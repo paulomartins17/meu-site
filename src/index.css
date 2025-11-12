@@ -1,0 +1,25 @@
+/* MUDANÇA 1: Importa a fonte 'Roboto Mono' do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Estilo base atualizado */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  color: #fff; /* Texto branco como padrão */
+  
+  /* MUDANÇA 2: Define a 'Roboto Mono' como fonte padrão */
+  font-family: 'Roboto Mono', monospace; 
+  overflow: hidden;
+}
+
+/* Customiza a cor de seleção de texto para combinar com o tema */
+::selection {
+  background-color: #fff;
+  color: #020617; /* O azul-escuro do fundo */
+}
